@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" role="img" aria-labelledby="title desc">
+  <title id="title">Network illustration</title>
+  <desc id="desc">Abstract network nodes connected together.</desc>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="320" fill="#0f172a" rx="24" ry="24" />
+  <g stroke="url(#grad)" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M60 220 Q120 180 180 220 T300 220" />
+    <path d="M80 120 Q150 60 220 140 T340 120" opacity="0.7" />
+  </g>
+  <g fill="#f8fafc">
+    <circle cx="60" cy="220" r="10" />
+    <circle cx="120" cy="180" r="10" />
+    <circle cx="180" cy="220" r="12" />
+    <circle cx="240" cy="180" r="10" />
+    <circle cx="300" cy="220" r="12" />
+    <circle cx="360" cy="200" r="10" />
+    <circle cx="100" cy="120" r="9" />
+    <circle cx="160" cy="80" r="11" />
+    <circle cx="220" cy="140" r="12" />
+    <circle cx="280" cy="100" r="9" />
+    <circle cx="340" cy="120" r="11" />
+  </g>
+</svg>

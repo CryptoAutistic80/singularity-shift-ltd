@@ -1,0 +1,27 @@
+name: Static site checks
+
+on:
+  push:
+    branches:
+      - main
+      - master
+      - develop
+  pull_request:
+
+jobs:
+  lint:
+    name: Validate HTML & links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run HTML validator
+        uses: Cyb3r-Jak3/html5validator-action@v7
+        with:
+          root: .
+          blacklist: "node_modules"
+      - name: Check links
+        uses: lycheeverse/lychee-action@v1
+        with:
+          args: --verbose --no-progress ./
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
