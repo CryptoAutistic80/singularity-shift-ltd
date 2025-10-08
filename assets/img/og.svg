@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Singularity Shift Ltd social preview</title>
+  <desc id="desc">Dark background with the Singularity Shift Ltd logomark and tagline Independent AI Development.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1f2937" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" rx="48" />
+  <g transform="translate(120, 140)" fill="#f8fafc">
+    <rect x="4" y="4" width="96" height="96" rx="24" fill="#1f2937" stroke="#94a3b8" stroke-width="4" />
+    <text x="52" y="78" text-anchor="middle" font-size="72" font-family="'Fira Sans', 'Segoe UI', sans-serif">∑</text>
+    <text x="140" y="60" font-size="52" font-weight="600" font-family="'Fira Sans', 'Segoe UI', sans-serif">Singularity Shift Ltd</text>
+    <text x="140" y="116" font-size="32" font-family="'Fira Sans', 'Segoe UI', sans-serif" fill="#cbd5f5">
+      Independent AI development in Cheltenham
+    </text>
+  </g>
+  <g transform="translate(120, 320)" font-family="'Fira Sans', 'Segoe UI', sans-serif" fill="#e2e8f0">
+    <text font-size="30" font-weight="500">• Applied AI systems and automation</text>
+    <text font-size="30" font-weight="500" dy="64">• On-chain integrations with Move &amp; Rust</text>
+    <text font-size="30" font-weight="500" dy="128">• Privacy-first infrastructure &amp; tooling</text>
+  </g>
+  <text x="120" y="560" font-size="28" font-family="'Fira Sans', 'Segoe UI', sans-serif" fill="#94a3b8">
+    singularityshiftai@gmail.com · singularityshift.dev
+  </text>
+</svg>
