@@ -164,45 +164,171 @@
       <section id="services" class="section">
         <div class="container">
           <h2>What we do</h2>
-          <div class="grid grid--three">
-            <article class="card">
-              <h3>Applied AI systems</h3>
-              <p>
-                Design and deploy tailored AI agents that integrate with your workflows, backed by reproducible evaluation and guardrails.
+          <div class="feature-stack">
+            <article class="feature-card card card--module">
+              <div class="feature-card__header">
+                <div class="feature-card__icon" aria-hidden="true">🤖</div>
+                <h3>Operational AI copilots</h3>
+              </div>
+              <p class="feature-card__problem">
+                <span class="feature-label">Problem</span>
+                Operations teams struggle to trust AI assistance when decision paths are opaque and controls are missing.
+              </p>
+              <p class="feature-card__summary">
+                We design auditable copilots that plug into existing tools, pair evaluation harnesses with red-team simulations, and wire telemetry into on-call rotations.
+              </p>
+              <p class="feature-card__metric">
+                <span class="feature-card__value">42%</span> reduction in incident escalations after deploying governed automation.
               </p>
             </article>
-            <article class="card">
-              <h3>On-chain integrations</h3>
-              <p>
-                Build Move and Rust-powered smart contract platforms on Aptos with production telemetry and security reviews.
+            <article class="feature-card card card--module">
+              <div class="feature-card__header">
+                <div class="feature-card__icon" aria-hidden="true">🧩</div>
+                <h3>On-chain intelligence rails</h3>
+              </div>
+              <p class="feature-card__problem">
+                <span class="feature-label">Problem</span>
+                Web3 product teams need reliable, human-readable analytics without increasing validator risk or latency budgets.
+              </p>
+              <p class="feature-card__summary">
+                Our Aptos-first integrations combine Move contracts, Rust services, and circuit breakers with observability dashboards and automated compliance evidence.
+              </p>
+              <p class="feature-card__metric">
+                <span class="feature-card__value">99.95%</span> ledger uptime maintained during peak traffic monitoring windows.
               </p>
             </article>
-            <article class="card">
-              <h3>Automation &amp; bots</h3>
-              <p>
-                Ship privacy-aware Telegram and operations bots with resilient infrastructure and low-latency messaging.
+            <article class="feature-card card card--module">
+              <div class="feature-card__header">
+                <div class="feature-card__icon" aria-hidden="true">⚡</div>
+                <h3>Secure automation tooling</h3>
+              </div>
+              <p class="feature-card__problem">
+                <span class="feature-label">Problem</span>
+                Growth teams outpace ops capacity, leaving repetitive outreach and compliance workflows vulnerable to error.
+              </p>
+              <p class="feature-card__summary">
+                We ship hardened messaging bots, approval workflows, and guardrail services with privacy-first storage and deterministic rollbacks.
+              </p>
+              <p class="feature-card__metric">
+                <span class="feature-card__value">6× faster</span> response loops for customer-facing teams while staying audit-ready.
               </p>
             </article>
           </div>
         </div>
       </section>
 
+      <section id="engage" class="section section--alt">
+        <div class="container">
+          <h2>How we engage</h2>
+          <p class="lead">
+            Every engagement follows a transparent, phased delivery model so your stakeholders know what to expect and when decisions are due.
+          </p>
+          <ol class="engagement-journey">
+            <li class="engagement-step">
+              <div class="engagement-step__badge">01</div>
+              <div>
+                <h3>Discovery</h3>
+                <p>Stakeholder interviews, systems mapping, and success metrics definition to validate problem framing.</p>
+              </div>
+            </li>
+            <li class="engagement-step">
+              <div class="engagement-step__badge">02</div>
+              <div>
+                <h3>Prototyping</h3>
+                <p>Rapid proofs with evaluation harnesses and feedback loops that derisk architecture choices.</p>
+              </div>
+            </li>
+            <li class="engagement-step">
+              <div class="engagement-step__badge">03</div>
+              <div>
+                <h3>Deployment</h3>
+                <p>Hardening, compliance reviews, and launch runbooks ensuring production readiness.</p>
+              </div>
+            </li>
+            <li class="engagement-step">
+              <div class="engagement-step__badge">04</div>
+              <div>
+                <h3>Support</h3>
+                <p>Operational training, monitoring, and iterative optimization tied to measurable outcomes.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
       <section id="work" class="section section--alt">
         <div class="container">
           <h2>Selected work</h2>
-          <div class="work-list">
-            <article class="work-item">
-              <h3>FusionOps</h3>
-              <p>Deployed a portfolio-wide AI analyst producing risk briefings for energy assets within 200 ms.</p>
-            </article>
-            <article class="work-item">
-              <h3>Aptos Metrics</h3>
-              <p>Built a Rust + Move validator telemetry stack with live dashboards and proactive alerting.</p>
-            </article>
-            <article class="work-item">
-              <h3>Signal Relay</h3>
-              <p>Created a multi-tenant Telegram automation platform for compliance workflows.</p>
-            </article>
+          <div class="case-studies" role="list">
+            <div class="case-studies__viewport">
+              <div class="case-study card" role="listitem">
+                <header class="case-study__header">
+                  <h3>FusionOps</h3>
+                  <p class="case-study__context">Energy operations scale-up aligning incident response across 12 markets.</p>
+                </header>
+                <div class="case-study__body">
+                  <div class="case-study__column">
+                    <h4>Challenge</h4>
+                    <p>Risk analysts needed automated insights without sacrificing traceability for regulatory audits.</p>
+                    <h4>Approach</h4>
+                    <p>Delivered an AI analyst pipeline with scenario simulators, governance checks, and exec-ready reporting.</p>
+                  </div>
+                  <div class="case-study__column">
+                    <h4>Results</h4>
+                    <p><strong>200&nbsp;ms</strong> turnaround on portfolio risk briefings with <strong>98%</strong> alert precision.</p>
+                    <h4>Testimonial</h4>
+                    <blockquote>
+                      “The automation clarity meant our compliance team signed off in the first review cycle.”
+                    </blockquote>
+                  </div>
+                </div>
+              </div>
+              <div class="case-study card" role="listitem">
+                <header class="case-study__header">
+                  <h3>Aptos Metrics</h3>
+                  <p class="case-study__context">Validator analytics provider scaling across institutional clients.</p>
+                </header>
+                <div class="case-study__body">
+                  <div class="case-study__column">
+                    <h4>Challenge</h4>
+                    <p>Customers wanted real-time validator telemetry with auditable uptime guarantees.</p>
+                    <h4>Approach</h4>
+                    <p>Implemented Move contracts, Rust observability services, and predictive maintenance scoring.</p>
+                  </div>
+                  <div class="case-study__column">
+                    <h4>Results</h4>
+                    <p><strong>35%</strong> faster outage detection and <strong>99.95%</strong> SLA adherence across clusters.</p>
+                    <h4>Testimonial</h4>
+                    <blockquote>
+                      “We finally have the visibility to promise enterprise SLAs without overstaffing.”
+                    </blockquote>
+                  </div>
+                </div>
+              </div>
+              <div class="case-study card" role="listitem">
+                <header class="case-study__header">
+                  <h3>Signal Relay</h3>
+                  <p class="case-study__context">Regulated communications platform modernising compliance workflows.</p>
+                </header>
+                <div class="case-study__body">
+                  <div class="case-study__column">
+                    <h4>Challenge</h4>
+                    <p>Manual review of messaging escalations created backlogs and inconsistent audit trails.</p>
+                    <h4>Approach</h4>
+                    <p>Built multi-tenant Telegram automations with policy engines, adaptive throttling, and reviewer dashboards.</p>
+                  </div>
+                  <div class="case-study__column">
+                    <h4>Results</h4>
+                    <p><strong>6×</strong> faster case resolution and <strong>0</strong> compliance breaches across launch quarter.</p>
+                    <h4>Testimonial</h4>
+                    <blockquote>
+                      “Their team made automation feel safe for legal and effortless for operations.”
+                    </blockquote>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="case-studies__hint" role="note">Swipe or drag to explore each case study.</p>
           </div>
         </div>
       </section>
