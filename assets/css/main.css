@@ -1087,6 +1087,17 @@ img {
   box-shadow: 0 24px 48px rgba(8, 12, 28, 0.45);
 }
 
+.about__profile-caption {
+  display: grid;
+  gap: var(--space-sm);
+  justify-items: center;
+}
+
+.about__identity {
+  display: grid;
+  gap: var(--space-3xs);
+}
+
 .about__profile img {
   border-radius: 28px;
   border: 2px solid rgba(245, 230, 216, 0.4);
