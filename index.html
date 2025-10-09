@@ -55,16 +55,11 @@
     <header class="site-header">
       <div class="container header-content">
         <a class="logo" href="/" aria-label="Singularity Shift Ltd home">
-          <img
-            class="logo__image"
-            src="/assets/img/logo_clean_white.png"
-            alt="Singularity Shift Ltd"
-            width="3000"
-            height="3000"
-          />
+          <span class="logo__mark" aria-hidden="true">Σ</span>
+          <span class="logo__type">Singularity Shift</span>
         </a>
         <nav class="nav" aria-label="Primary">
-          <ul>
+          <ul class="nav__list">
             <li><a href="#services">Services</a></li>
             <li><a href="#work">Work</a></li>
             <li><a href="#tech">Tech</a></li>
@@ -72,31 +67,96 @@
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
+        <div class="header-actions">
+          <button class="theme-toggle" type="button" aria-label="Toggle theme">
+            <span class="theme-toggle__icon" aria-hidden="true">☾</span>
+            <span class="theme-toggle__label">Theme</span>
+          </button>
+          <a
+            class="button button--small"
+            href="https://cal.com"
+            rel="noopener"
+            target="_blank"
+          >
+            Book consultation
+          </a>
+        </div>
       </div>
     </header>
     <main id="main">
       <section class="hero" aria-labelledby="hero-title">
         <div class="container hero__content">
-          <div>
+          <div class="hero__narrative">
             <p class="eyebrow">Independent AI development in Cheltenham</p>
             <h1 id="hero-title">Rigorous software for high-impact automation.</h1>
             <p class="lead">
               Singularity Shift Ltd partners with founders and technical teams to design, build, and ship AI-driven products with dependable infrastructure and privacy-first data practices.
             </p>
-            <div class="cta-group">
-              <a class="button" href="mailto:singularityshiftai@gmail.com">Email us</a>
-              <a class="button button--ghost" href="#contact">View contact options</a>
+            <ul class="hero__differentiators" aria-label="Key differentiators">
+              <li>
+                <strong>Production-ready delivery</strong>
+                <span>Auditability, guardrails, and on-call support baked into every launch.</span>
+              </li>
+              <li>
+                <strong>Research-grade rigor</strong>
+                <span>Scenario testing, evaluation harnesses, and traceable decision logs.</span>
+              </li>
+              <li>
+                <strong>Secure integrations</strong>
+                <span>Privacy-first data flows with cryptography and zero-trust automation.</span>
+              </li>
+            </ul>
+            <div class="hero__cta">
+              <div class="cta-group">
+                <a class="button" href="mailto:singularityshiftai@gmail.com">Start a project</a>
+                <a class="button button--ghost" href="#contact">View contact options</a>
+              </div>
+              <p class="cta-microcopy">Response within 1 business day.</p>
+            </div>
+            <div class="hero__trust" aria-label="Trust badges">
+              <span class="hero__trust-label">Trusted by teams at</span>
+              <ul class="hero__trust-badges">
+                <li>FusionOps</li>
+                <li>Aptos Metrics</li>
+                <li>Signal Relay</li>
+                <li>CyberShield Labs</li>
+              </ul>
             </div>
           </div>
-          <figure class="hero__aside hero__aside--logo">
-            <img
-              class="hero__logo"
-              src="/assets/img/logo_clean_white.png"
-              alt="Singularity Shift Ltd logo"
-              width="3000"
-              height="3000"
-              decoding="async"
-            />
+          <figure class="hero__visual" aria-label="Delivery insights dashboard mockup">
+            <div class="hero-visual">
+              <div class="hero-visual__card hero-visual__card--primary">
+                <div class="hero-visual__header">
+                  <span>Automation health</span>
+                  <span class="hero-visual__status">98.4%</span>
+                </div>
+                <ul class="hero-visual__metrics">
+                  <li>
+                    Latency
+                    <span>182 ms</span>
+                  </li>
+                  <li>
+                    Coverage
+                    <span>42 playbooks</span>
+                  </li>
+                  <li>
+                    Guardrails
+                    <span>17 active</span>
+                  </li>
+                </ul>
+                <div class="hero-visual__timeline">
+                  <div class="hero-visual__bar" style="width: 92%"></div>
+                </div>
+              </div>
+              <div class="hero-visual__card hero-visual__card--secondary">
+                <h3>Delivery sprint</h3>
+                <ul>
+                  <li>Ops agent rollout — <span>Live</span></li>
+                  <li>Telemetry dashboards — <span>QA</span></li>
+                  <li>Risk simulations — <span>Ready</span></li>
+                </ul>
+              </div>
+            </div>
           </figure>
         </div>
       </section>
